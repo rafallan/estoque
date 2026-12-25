@@ -445,11 +445,11 @@ function loteBadge(dias: number): { label: string; cls: string } {
                 <div class="relative z-10 mt-3 text-3xl font-extrabold tracking-tight tabular-nums">
                     {{ kpis.total_produtos }} <span class="text-base font-semibold text-indigo-100">SKUs</span>
                 </div>
-                <div class="relative z-10 mt-2 flex items-center gap-2 text-xs text-indigo-100">
-                    <span class="rounded-full bg-white/20 px-2 py-0.5 font-bold text-white">
+                <div class="relative z-10 mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-indigo-100">
+                    <span class="shrink-0 whitespace-nowrap rounded-full bg-white/20 px-2 py-0.5 font-bold text-white">
                         {{ kpis.promocoes_ativas_count }} ativa(s)
                     </span>
-                    <span>promoção(ões) vigentes agora</span>
+                    <span class="whitespace-nowrap">promoção(ões) agora</span>
                 </div>
             </div>
 

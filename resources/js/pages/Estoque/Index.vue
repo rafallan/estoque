@@ -275,7 +275,7 @@ function percentualEstoque(atual: number, minimo: number): number {
                     </p>
                 </div>
 
-                <div class="flex flex-wrap items-center gap-2">
+                <div class="flex shrink-0 flex-wrap items-center gap-2">
                     <div class="flex items-center gap-3 rounded-xl border border-white/15 bg-white/10 px-4 py-2 backdrop-blur-sm">
                         <div class="text-center">
                             <div class="text-[10px] font-semibold tracking-wider text-sky-200 uppercase">Movim.</div>

@@ -212,11 +212,11 @@ function confirmarExclusao(): void {
             <div
                 v-for="role in roles"
                 :key="role.id"
-                class="flex flex-col justify-between overflow-hidden rounded-2xl border bg-card shadow-sm transition hover:shadow-md"
+                class="flex flex-col overflow-hidden rounded-2xl border bg-card shadow-sm transition hover:shadow-md"
                 :class="role.is_protected ? 'border-emerald-500/40' : ''"
             >
                 <div
-                    class="h-1.5 w-full"
+                    class="h-1.5 w-full shrink-0"
                     :class="
                         role.is_protected
                             ? 'bg-gradient-to-r from-emerald-500 via-teal-500 to-indigo-500'
@@ -227,7 +227,7 @@ function confirmarExclusao(): void {
                                 : 'bg-gradient-to-r from-violet-500 to-fuchsia-500'
                     "
                 />
-                <div class="p-5">
+                <div class="flex-1 p-5">
                     <div class="flex items-start justify-between gap-3">
                         <div class="flex items-center gap-3">
                             <div
